@@ -2,6 +2,8 @@
 Für die Datenbank als auch die API wurden Container erstellt.
 
 ## FastAPI Container
+`servicename: fastapi`
+
 ### Offene Ports:
 Hostport: `8000` 
 
@@ -15,6 +17,7 @@ Containerport: `8000`
 
 
 ## MariaDB Container
+`servicename: bikedb`
 ### Offene Ports:
 Hostport: `8080` - für das Testen, ist in `final release` nicht offen, nur im Branch `unittest`
 
