@@ -1,10 +1,16 @@
-# API - made with fastapi
+# API - made with FastAPI
 ## Login
 Für den Benutzer Login wird ein Passwort und ein Benutzername benötigt.
 Sobald diese eingegeben werden wir ein JSON Web Token generiert, der nun unser 'Acces Token' ist. Er ist für den Login 30 Minuten gültig.
 Der Login wird mit dem API-Call `/token` durchgeführt. Bei jedem Request bei dem es benötigt wird, wird der JWT-Token im Header mitgegeben.
 
 Security Schema: ` OAuth2`
+
+Für das Ausprobieren der API-Calls steht eine grafische Oberfläche im Browser zur Verfügung.
+
+Diese kann unter http://127.0.0.1:8000/docs oder http://127.0.0.1:8000/redoc eingesehen werden, wenn die Container gestartet sind.
+Oben rechts ist ein 'Authorize'-Button in dem man sich mit dem Testbenutzer: `username: testUser , password: 123`
+Die Oberfläche dient der beispielhaften Erläuterung der Funktionen der API und stellt eine Erweiterung zu diesem Dokument dar.
 
 ### /token Call `POST`
 Bei einem erfolgreichen Response wird folgendes zurückgegeben:
@@ -44,35 +50,9 @@ Request Body:
 }
 ```
 
-#### `/users/all`
-`GET`Gibt alle Benutzer in der Datenbank zurück.
-
-Response Body:
-
-```
-[
-  {
-    "email": "example@example.com",
-    "userID": 1,
-    "coins": 10.5,
-    "userName": "exampleuser",
-    "password": "nicehash"
-  }
-]
-```
-
-#### `/users/{user_id}`
-`GET` Anhand der Benutzer-ID wird der Benutzer mit zusätzlichen Attributen zurückgegeben.
-
-Response Body:
-```
-{
-  "userName": "string",
-  "email": "string",
-  "userID": 0,
-  "coins": 0
-}
-```
+#### `/users/get_balance`
+`POST`
+Gibt den aktuellen Wert der Coins im Wallet des angemeldeten Users zurück.
 
 
 ### `/history Calls`
