@@ -23,6 +23,8 @@ Hostport: `8080` - für das Testen, ist in `final release` nicht offen, nur im B
 
 Containerport: `3306` - für Empfang der Queries
 
+Sollte die Datenbank neu initiert werden muss der Ordner `bikeminer/containers/db` gelöscht werden. Dies dient dazu die Datenbank zurück zu setzen.
+
 ### Datenbankzugriff
 * User: ```profi```
 * Passwort: ```bikeminerdb```
