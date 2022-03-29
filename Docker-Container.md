@@ -1,20 +1,36 @@
 # Container
+Für die Datenbank als auch die API wurden Container erstellt.
 
-## Zugangsdaten
+## FastAPI Container
+### Offene Ports:
+Hostport: `8000` 
+
+Containerport: `8000` 
+
+### Zugangsdaten für die Nutzung der API
+
+#### Testbenutzer
+* User: ```testUser```
+* Passwort: ```123```
+
+
+## MariaDB Container
+### Offene Ports:
+Hostport: `8080` - für das Testen, ist in `final release` nicht offen, nur im Branch `unittest`
+
+Containerport: `3306` - für Empfang der Queries
 
 ### Datenbankzugriff
 * User: ```profi```
 * Passwort: ```bikeminerdb```
+* Datenbank: ```bikeminer```
 
-### Beispieluser
-* User: ```testUser```
-* Passwort: ```123```
+Falls das Root-Passwort benötigt wird kann es in `bikeminer/containers/docker-compose.yml` eingesehen werden
 
-## Datenbanktabellen
+### Datenbanktabellen
 
-### Schema ```bikeminer```
+#### Schema/Datenbank ```bikeminer```
 
-### Tabellen
 
 #### ```bikeminer.Users```
 
