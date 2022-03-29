@@ -9,3 +9,5 @@ Test the token creation for logging in
 - ```uvicorn sql_app.main:app --reload --port 1234```
 - Navigate into sql_app
 - ```pytest```
+
+This will test wether the correct username and password yields a token from the server.
