@@ -1,6 +1,4 @@
-# Unittests
-
-## API
+# API
 Test the token creation for logging in
 
 - Start the docker container 
