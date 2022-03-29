@@ -1,6 +1,7 @@
 # API
 Test the token creation for logging in
 
+- Switch branch to "unittest"
 - Start the docker container 
 - Tested for Python version ```3.10.2```
 - Navigate to bikeminer/api_bikeminer
