@@ -2,5 +2,5 @@ Welcome to the bikeminer wiki!
 
 $$
 \usepackage{hyperref}
-[dwdwd](../tree/main/BikeMiner-app/Documentation/api/index.html)
+[dwdwd](https://raw.githubusercontent.com/[Software-Engineering-DHBW]/[bikeminer]/[main]/[Documentation/api/index.html])
 $$
